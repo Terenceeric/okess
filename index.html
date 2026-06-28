@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OKESS · Perfume & Skin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Crawler Banner -->
+    <div class="crawler">
+        <div class="crawler-track">
+            <span>✨ Free shipping on orders over €80</span>
+            <span>🌸 New: Spring Collection now available</span>
+            <span>🎁 3 free samples with every order</span>
+            <span>🌿 Loyalty program – earn points with each purchase</span>
+            <span>✨ Free shipping on orders over €80</span>
+            <span>🌸 New: Spring Collection now available</span>
+            <span>🎁 3 free samples with every order</span>
+            <span>🌿 Loyalty program – earn points with each purchase</span>
+        </div>
+    </div>
+
+    <!-- Desktop Header (hidden on mobile) -->
+    <header class="header desktop-header">
+        <div class="container nav">
+            <div class="logo">
+                <img src="logo.png" alt="OKESS Perfume" />
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for perfumes, skincare..." />
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="nav-actions">
+                <span class="login-text">Login</span>
+                <i class="fas fa-shopping-bag"></i>
+                <span class="badge">3</span>
+            </div>
+        </div>
+        <div class="container nav-links-wrapper">
+            <div class="nav-links">
+                <a href="#">Perfumes</a>
+                <a href="#">Skincare</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Best Sellers</a>
+                <a href="#">Our Story</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Slider (auto‑slide) -->
+        <section class="hero-slider">
+            <!-- Mobile header (visible only on mobile, inside banner) -->
+            <div class="mobile-header">
+                <div class="logo">
+                    <img src="logo.png" alt="OKESS Perfume" />
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for perfumes, skincare..." />
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+                <div class="nav-actions">
+                    <span class="login-text">Login</span>
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge">3</span>
+                </div>
+            </div>
+
+            <div class="hero-slides">
+                <!-- slide 0: banner-2 overlay -->
+                <div class="hero-slide banner-overlay active">
+                    <div class="hero-banner-image">
+                        <img src="banner-2.png" alt="Spring Edition Banner" />
+                    </div>
+                    <div class="hero-content overlay-content">
+                        <span class="tag"><i class="fas fa-leaf"></i> Spring Edition</span>
+                        <h1>Okess <span class="highlight">Perfumery</span></h1>
+                        <p>Discover our exquisite fragrance collection.</p>
+                        <button class="btn-primary"><i class="fas fa-gem"></i> Private Collection</button>
+                    </div>
+                </div>
+
+                <!-- slide 1: banner-1 overlay -->
+                <div class="hero-slide banner-overlay">
+                    <div class="hero-banner-image">
+                        <img src="banner-1.png" alt="Supremacy Banner" />
+                    </div>
+                    <div class="hero-content overlay-content">
+                        <span class="tag"><i class="fas fa-crown"></i> Iconic</span>
+                        <h1><span class="highlight">OKESS</span> perfumery</h1>
+                        <p>Bold, captivating, and unforgettable – the new expression of power and elegance.</p>
+                        <button class="btn-primary"><i class="fas fa-fire"></i> Discover Supreme</button>
+                    </div>
+                </div>
+
+                <!-- slide 2: banner-3 overlay -->
+                <div class="hero-slide banner-overlay">
+                    <div class="hero-banner-image">
+                        <img src="banner-3.jpeg" alt="Discovery Set Banner" />
+                    </div>
+                    <div class="hero-content overlay-content">
+                        <span class="tag"><i class="fas fa-gift"></i> Exclusive Offer</span>
+                        <h1>Discovery <span class="highlight">Set</span></h1>
+                        <p>Receive 3 complimentary samples with your order and enjoy 15% off your first purchase</p>
+                        <button class="btn-primary"><i class="fas fa-arrow-right"></i> Claim Offer</button>
+                    </div>
+                </div>
+            </div>
+            <!-- slider dots -->
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </section>
+
+        <!-- Mobile Navigation (visible only on mobile) -->
+        <div class="mobile-nav-links">
+            <a href="#">Perfumes</a>
+            <a href="#">Skincare</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Best Sellers</a>
+            <a href="#">Our Story</a>
+        </div>
+
+        <!-- Product Grid: Bestsellers -->
+        <div class="section-title">
+            <i class="fas fa-crown"></i> Our Best Sellers
+            <span class="title-line"></span>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+
+        <!-- Feature Banner -->
+        <section class="feature-banner">
+            <h2><i class="fas fa-gift"></i> Exclusive Offer: Discovery Set</h2>
+            <p style="color:#f2ece8; opacity:0.8; max-width:50%;">Receive 3 free samples with your order and get 15% off your first purchase.</p>
+            <button class="btn-primary" style="background:#b48b7a;"><i class="fas fa-arrow-right"></i> Discover Now</button>
+        </section>
+
+        <!-- Product Grid: Skincare -->
+        <div class="section-title">
+            <i class="fas fa-droplet"></i> Skincare Essentials
+            <span class="title-line"></span>
+        </div>
+        <div class="product-grid" id="skinGrid"></div>
+    </main>
+
+    <!-- Login / Sign Up Modal -->
+    <div class="modal-overlay" id="authModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="login">Login</button>
+                <button class="tab-btn" data-tab="signup">Sign Up</button>
+            </div>
+            <div class="tab-content" id="loginTab">
+                <form id="loginForm">
+                    <input type="email" placeholder="Email" required />
+                    <input type="password" placeholder="Password" required />
+                    <button type="submit">Log In</button>
+                </form>
+            </div>
+            <div class="tab-content" id="signupTab" style="display:none;">
+                <form id="signupForm">
+                    <input type="text" placeholder="Full Name" required />
+                    <input type="email" placeholder="Email" required />
+                    <input type="password" placeholder="Password" required />
+                    <button type="submit">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="container footer">
+        <div class="logo" style="font-size:22px; background: none; -webkit-text-fill-color: #b48b7a; font-weight:600;">
+            <i class="fas fa-spa" style="-webkit-text-fill-color:#b48b7a;"></i> OKESS
+        </div>
+        <div class="footer-links">
+            <a href="#">Help</a>
+            <a href="#">Returns</a>
+            <a href="#">Terms</a>
+            <a href="#">Contact</a>
+            <a href="#">Loyalty</a>
+        </div>
+        <div class="social">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-tiktok"></i>
+            <i class="fab fa-pinterest"></i>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
